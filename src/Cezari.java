@@ -37,7 +37,7 @@ void main() {
             if (!Evogel && !Emadhe) {
                 IO.println("Shkruani nje shkronje nga a-z pa ë dhe ç ");
             }else {
-                char fillimi = Emadhe ? 'a' : 'A';;
+                char fillimi = Emadhe ? 'A' : 'a';
                 //nese shkronja eshte e madhe, fillimi do te jete 'A', nese eshte e vogel, fillimi do te jete 'a'
                 int pozita = (shkronja - fillimi+drejtimi * zhvendosja + 26) % 26;
 
